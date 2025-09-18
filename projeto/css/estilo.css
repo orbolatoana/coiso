@@ -1,0 +1,51 @@
+html {
+    cursor: url(../img/mata_mosca.png) 30 30, auto;
+}
+
+body{
+    background-image: url('../img/fundo.png');
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+}
+.mosquito1{
+    
+    height: 90px;
+}
+.mosquito2{
+    
+    height: 100px;
+}
+.mosquito3{
+    
+    height: 110px;
+}
+.ladoA{
+    transform: scaleX(1);
+}
+.ladoB{
+    transform: scaleX(-1);
+}
+.painel{
+    position: absolute;
+    width: 190px;
+    padding: 10px;
+    left: 0;
+    bottom: 0px;
+    border-top: solid #fff;
+    background-color: #fff;
+    opacity: 0.7;
+}
+.vida{
+    float: left;
+}
+.cronometro{
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+}
+.img{
+    margin-top: 250px;
+    width: 1100px;
+
+}
